@@ -1,3 +1,5 @@
+## Introduction
+
 The `BasicTypeConverter` converts using PHP´s internal casting, with a few special cases.
 
 * If input is an Object and output type is Array or Object, `get_object_vars()` is used to extract object variables.
