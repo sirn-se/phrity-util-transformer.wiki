@@ -13,8 +13,8 @@ $converter->transform($myEnum, Type::STRING); // -> string output
 
 // Force string conversion
 $converter = new EnumConverter(true);
-$converter->canTransform($myEnum; // -> bool
-$converter->transform($myEnum; // -> string output
+$converter->canTransform($myEnum); // -> bool
+$converter->transform($myEnum); // -> string output
 ```
 
 ## Type conversion examples
