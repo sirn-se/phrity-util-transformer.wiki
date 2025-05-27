@@ -1,3 +1,5 @@
+## [Introduction](https://github.com/sirn-se/phrity-util-transformer/wiki/Converter:-Throwable#introduction)
+
 The `Type` defines types as string, and is used as type definers throughout the library.
 En extension may define its own types.
 
